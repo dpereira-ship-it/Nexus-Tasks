@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Tasks",
+  "description": "A powerful, Notion-inspired project and task manager with AI-assisted workflows, team collaboration views, and seamless workspace organization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
